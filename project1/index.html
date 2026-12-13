@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viva La Vida - Annual College Festival</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="#home" class="logo">Viva La Vida</a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="nav-register-btn" class="btn btn-primary">Register</button>
+        </nav>
+    </header>
+
+    <main>
+
+
+        <!-- Main Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="hero-date">March 15 &ndash; 19, 2026 &bull; Annual College Fest</p>
+                <h1>Viva La Vida</h1>
+                <p class="tagline">Music, ideas, and five days on campus.</p>
+                <p class="hero-description">
+                    Join students from across departments for live acoustic sets, a 24-hour hackathon, photography walks, sports knockouts, and evening stage shows.
+                </p>
+                <div class="hero-actions">
+                    <button id="explore-events-btn" class="btn btn-primary hero-btn">Explore Events</button>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- Events -->
+        <section id="events" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Featured Events</h2>
+                    <p class="section-subtitle">Pick an event below to view timings and register your spot.</p>
+                </div>
+
+                <div class="events-grid">
+                    <article class="event-card">
+                        <img src="images/Open mic.jpeg" alt="Microphone and acoustic guitar on a rooftop stage" class="event-image" loading="lazy">
+                        <div class="card-body">
+                            <h3>Open Mic Night</h3>
+                            <p class="event-desc">Solo singing, acoustic music, spoken word, and stand-up slots (5 minutes per act).</p>
+                            <ul class="event-meta">
+                                <li><strong>Date:</strong> March 15, 6:00 PM</li>
+                                <li><strong>Venue:</strong> College Auditorium</li>
+                            </ul>
+                            <button class="btn btn-primary register-event-btn" data-event="Open Mic Night">Register Now</button>
+                        </div>
+                    </article>
+
+                    <article class="event-card">
+                        <img src="images/download (20).jpeg" alt="Students working on laptops during a hackathon" class="event-image" loading="lazy">
+                        <div class="card-body">
+                            <h3>Hackathon</h3>
+                            <p class="event-desc">A 24-hour team coding challenge to build practical software or hardware prototypes.</p>
+                            <ul class="event-meta">
+                                <li><strong>Date:</strong> March 16, 9:00 AM</li>
+                                <li><strong>Venue:</strong> Innovation Lab, Block B</li>
+                            </ul>
+                            <button class="btn btn-primary register-event-btn" data-event="Hackathon">Register Now</button>
+                        </div>
+                    </article>
+
+                    <article class="event-card">
+                        <img src="images/dance.jpeg" alt="Students performing on stage under evening lanterns" class="event-image" loading="lazy">
+                        <div class="card-body">
+                            <h3>Cultural Fest</h3>
+                            <p class="event-desc">Evening showcase featuring college bands, group dance, theatre, and folk performances.</p>
+                            <ul class="event-meta">
+                                <li><strong>Date:</strong> March 16, 6:30 PM</li>
+                                <li><strong>Venue:</strong> Main Courtyard Stage</li>
+                            </ul>
+                            <button class="btn btn-primary register-event-btn" data-event="Cultural Fest">Register Now</button>
+                        </div>
+                    </article>
+
+                    <article class="event-card">
+                        <img src="images/game.jpeg" alt="Students playing console and PC games in the lounge" class="event-image" loading="lazy">
+                        <div class="card-body">
+                            <h3>Gaming Arena</h3>
+                            <p class="event-desc">Knockout brackets for FIFA, Valorant, and retro arcade classics with squad prizes.</p>
+                            <ul class="event-meta">
+                                <li><strong>Date:</strong> March 17, 11:00 AM</li>
+                                <li><strong>Venue:</strong> Student Lounge, Block C</li>
+                            </ul>
+                            <button class="btn btn-primary register-event-btn" data-event="Gaming Arena">Register Now</button>
+                        </div>
+                    </article>
+
+                    <article class="event-card">
+                        <img src="images/photo.jpeg" alt="Film camera and instant prints on a wooden bench" class="event-image" loading="lazy">
+                        <div class="card-body">
+                            <h3>Photography Contest</h3>
+                            <p class="event-desc">On-campus photo walk and submission round on the theme "Golden Hour on Campus".</p>
+                            <ul class="event-meta">
+                                <li><strong>Date:</strong> March 17, 3:30 PM</li>
+                                <li><strong>Venue:</strong> Art Gallery Pavilion</li>
+                            </ul>
+                            <button class="btn btn-primary register-event-btn" data-event="Photography Contest">Register Now</button>
+                        </div>
+                    </article>
+
+                    <article class="event-card">
+                        <img src="images/quiz.jpeg" alt="Quiz teams writing answers in the library hall" class="event-image" loading="lazy">
+                        <div class="card-body">
+                            <h3>Quiz Competition</h3>
+                            <p class="event-desc">Teams of two compete across general knowledge, music, tech, and buzzer rounds.</p>
+                            <ul class="event-meta">
+                                <li><strong>Date:</strong> March 18, 10:30 AM</li>
+                                <li><strong>Venue:</strong> Central Library Hall</li>
+                            </ul>
+                            <button class="btn btn-primary register-event-btn" data-event="Quiz Competition">Register Now</button>
+                        </div>
+                    </article>
+
+                    <article class="event-card">
+                        <img src="images/sports.jpeg" alt="Students playing outdoor basketball at sunset" class="event-image" loading="lazy">
+                        <div class="card-body">
+                            <h3>Sports Mania</h3>
+                            <p class="event-desc">Inter-department 3v3 basketball knockouts and evening track relay races.</p>
+                            <ul class="event-meta">
+                                <li><strong>Date:</strong> March 18, 4:00 PM</li>
+                                <li><strong>Venue:</strong> Campus Sports Ground</li>
+                            </ul>
+                            <button class="btn btn-primary register-event-btn" data-event="Sports Mania">Register Now</button>
+                        </div>
+                    </article>
+
+                    <article class="event-card">
+                        <img src="images/Robot in Exhibition.jpeg" alt="Student robotics and engineering stalls on the campus lawn" class="event-image" loading="lazy">
+                        <div class="card-body">
+                            <h3>Tech Fest</h3>
+                            <p class="event-desc">Live student project expo showcasing robotics, IoT demos, and mini hardware builds.</p>
+                            <ul class="event-meta">
+                                <li><strong>Date:</strong> March 19, 10:00 AM</li>
+                                <li><strong>Venue:</strong> Main Campus Lawn</li>
+                            </ul>
+                            <button class="btn btn-primary register-event-btn" data-event="Tech Fest">Register Now</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Schedule -->
+        <section id="schedule" class="section section-tinted">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Event Schedule</h2>
+                    <p class="section-subtitle">Five-day timetable across campus venues.</p>
+                </div>
+
+                <div class="table-wrap">
+                    <table class="schedule-table">
+                        <thead>
+                            <tr>
+                                <th>Day &amp; Date</th>
+                                <th>Time</th>
+                                <th>Event</th>
+                                <th>Venue</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Day 1 &bull; Mar 15</td>
+                                <td>4:30 PM</td>
+                                <td>Registration Desk &amp; Check-In</td>
+                                <td>Main Gate Foyer</td>
+                            </tr>
+                            <tr>
+                                <td>Day 1 &bull; Mar 15</td>
+                                <td>6:00 PM</td>
+                                <td>Open Mic Night</td>
+                                <td>College Auditorium</td>
+                            </tr>
+                            <tr>
+                                <td>Day 2 &bull; Mar 16</td>
+                                <td>9:00 AM</td>
+                                <td>Hackathon Kickoff</td>
+                                <td>Innovation Lab, Block B</td>
+                            </tr>
+                            <tr>
+                                <td>Day 2 &bull; Mar 16</td>
+                                <td>6:30 PM</td>
+                                <td>Cultural Fest Showcase</td>
+                                <td>Main Courtyard Stage</td>
+                            </tr>
+                            <tr>
+                                <td>Day 3 &bull; Mar 17</td>
+                                <td>11:00 AM</td>
+                                <td>Gaming Arena Qualifiers</td>
+                                <td>Student Lounge, Block C</td>
+                            </tr>
+                            <tr>
+                                <td>Day 3 &bull; Mar 17</td>
+                                <td>3:30 PM</td>
+                                <td>Photography Contest Walk</td>
+                                <td>Art Gallery Pavilion</td>
+                            </tr>
+                            <tr>
+                                <td>Day 4 &bull; Mar 18</td>
+                                <td>10:30 AM</td>
+                                <td>Quiz Competition</td>
+                                <td>Central Library Hall</td>
+                            </tr>
+                            <tr>
+                                <td>Day 4 &bull; Mar 18</td>
+                                <td>4:00 PM</td>
+                                <td>Sports Mania</td>
+                                <td>Campus Sports Ground</td>
+                            </tr>
+                            <tr>
+                                <td>Day 5 &bull; Mar 19</td>
+                                <td>10:00 AM</td>
+                                <td>Tech Fest Finale &amp; Awards</td>
+                                <td>Main Campus Lawn</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Announcements -->
+                <div id="announcements" class="notices">
+                    <h3>Important Notices</h3>
+                    <ul class="notice-list">
+                        <li><strong>College ID required:</strong> Please carry your valid student ID card and arrive 20 minutes before your event starts.</li>
+                        <li><strong>Open Mic soundcheck:</strong> Registered performers can drop by the auditorium at 4:45 PM for mic and instrument checks.</li>
+                        <li><strong>Photography theme:</strong> Both DSLR/phone and film entries are welcome under the theme <em>"Golden Hour on Campus"</em>.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section id="gallery" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Campus Gallery</h2>
+                    <p class="section-subtitle">Moments from rehearsals, evening stages, and past fests.</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <figure class="gallery-item">
+                        <img src="images/hero-bg.jpg" alt="Evening stage with warm lights and indie band" loading="lazy">
+                        <figcaption>Amphitheater Soundcheck</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="images/open-mic.jpg" alt="Rooftop acoustic microphone under string lights" loading="lazy">
+                        <figcaption>Rooftop Acoustic Session</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="images/dance.jpeg" alt="Lantern-lit cultural performance" loading="lazy">
+                        <figcaption>Lanterns &amp; Folk Dance</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="images/photo.jpeg" alt="Vintage SLR camera and polaroid photos on bench" loading="lazy">
+                        <figcaption>Campus Photo Walk</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="images/game.jpeg" alt="Students playing retro games in campus lounge" loading="lazy">
+                        <figcaption>Gaming Lounge Qualifiers</figcaption>
+                    </figure>
+                    <figure class="gallery-item">
+                        <img src="images/sports.jpeg" alt="Golden-hour college basketball match" loading="lazy">
+                        <figcaption>Sunset Court Finals</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- About  -->
+        <section id="about" class="section section-tinted">
+            <div class="container about-content">
+                <div class="section-header">
+                    <h2>About Viva La Vida</h2>
+                </div>
+                <p>
+                    Viva La Vida is our annual five-day student festival organised by the cultural and technical clubs on campus. What started as a small weekend open mic and coding meet has grown into a week where students from every department come together to perform, build projects, compete, and unwind before end-semester exams.
+                </p>
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Contact Us</h2>
+                    <p class="section-subtitle">Have a question about rules, timings, or team entries? Reach the student desk.</p>
+                </div>
+
+                <div class="contact-row">
+                    <div class="contact-item">
+                        <h3>Festival Helpdesk</h3>
+                        <p>Student Activity Centre, Ground Floor</p>
+                        <p>Main Campus Building</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Email &amp; Phone</h3>
+                        <p><a href="mailto:hello@vivalavidafest.edu">hello@vivalavidafest.edu</a></p>
+                        <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Desk Hours</h3>
+                        <p>Monday &ndash; Saturday</p>
+                        <p>10:00 AM &ndash; 5:00 PM</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p class="footer-brand">Viva La Vida &bull; Annual College Festival</p>
+            <ul class="footer-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#schedule">Schedule</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <p class="copyright">&copy; 2026 Viva La Vida Student Committee</p>
+        </div>
+    </footer>
+
+    <!-- Registration  -->
+    <div id="registration-modal" class="modal-overlay" aria-hidden="true">
+        <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <button id="close-modal-btn" class="modal-close" aria-label="Close registration form">&times;</button>
+
+            <div id="form-container">
+                <h2 id="modal-title">Event Registration</h2>
+                <p class="modal-subtitle">Enter your student details to register for an event.</p>
+
+                <form id="registration-form" novalidate>
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" name="fullName" autocomplete="name" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="rollNumber">College Roll Number</label>
+                            <input type="text" id="rollNumber" name="rollNumber" placeholder="e.g., 24CS045" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactNumber">Phone Number</label>
+                            <input type="tel" id="contactNumber" name="contactNumber" autocomplete="tel" placeholder="10-digit number" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">College Email</label>
+                        <input type="email" id="email" name="email" autocomplete="email" placeholder="student@college.edu" required>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="department">Department</label>
+                            <input type="text" id="department" name="department" placeholder="e.g., CSE, ECE, BBA" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="yearOfStudy">Year of Study</label>
+                            <select id="yearOfStudy" name="yearOfStudy" required>
+                                <option value="">Select year</option>
+                                <option value="1st Year">1st Year</option>
+                                <option value="2nd Year">2nd Year</option>
+                                <option value="3rd Year">3rd Year</option>
+                                <option value="4th Year">4th Year</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="eventSelect">Event</label>
+                        <select id="eventSelect" name="eventSelect" required>
+                            <option value="">Choose an event</option>
+                            <option value="Open Mic Night">Open Mic Night</option>
+                            <option value="Hackathon">Hackathon</option>
+                            <option value="Cultural Fest">Cultural Fest</option>
+                            <option value="Gaming Arena">Gaming Arena</option>
+                            <option value="Photography Contest">Photography Contest</option>
+                            <option value="Quiz Competition">Quiz Competition</option>
+                            <option value="Sports Mania">Sports Mania</option>
+                            <option value="Tech Fest">Tech Fest</option>
+                        </select>
+                    </div>
+
+                    <p id="form-error" class="form-error" role="alert"></p>
+
+                    <div class="form-actions">
+                        <button type="submit" class="btn btn-primary">Submit Registration</button>
+                        <button type="button" id="cancel-register-btn" class="btn btn-secondary">Cancel</button>
+                    </div>
+                </form>
+            </div>
+
+            <div id="registration-success" class="success-box hidden">
+                <h2>Registration Confirmed</h2>
+                <p id="success-message" class="success-message"></p>
+                <p class="success-note">Please carry your college ID card and arrive 20 minutes before the event begins.</p>
+                <div class="form-actions">
+                    <button type="button" id="register-another-btn" class="btn btn-secondary">Register Another Event</button>
+                    <button type="button" id="back-home-btn" class="btn btn-primary">Done</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
